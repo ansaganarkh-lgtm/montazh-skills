@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8">
+<title>Видео курстар</title>
+<meta name="claude:search" content="Landing page that sells video courses: filming reels on a phone, editing with AI, and long YouTube videos. Visitors switch between Kazakh and Russian, compare courses, and open WhatsApp with a ready order message. Bold coral, lemon and blue poster look with a drawn phone and editing timeline. Also: course website, online school, сайт курсов.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light;--red:#ff5533;--sun:#ffdf3a;--blue:#2336e0;--ink:#1d1022}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--red);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}
+h1,h2{font-weight:900;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,52px)}h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:25px;line-height:1.15;font-weight:900}
+.in{max-width:1240px;margin:auto}
+.band{padding:clamp(48px,7vw,88px) max(5vw,16px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:14px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;text-align:center}
+.btn:hover{background:var(--blue)}
+header{padding:14px max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:8px 26px}
+.logo{font-weight:900;font-size:20px;text-decoration:none;margin-right:auto;line-height:1.1}
+nav{display:flex;gap:22px}nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline}
+.lang{display:flex;background:#fff;border-radius:12px;padding:3px}
+.lang button{border:0;background:none;color:var(--ink);font:700 15px Rubik,Arial,sans-serif;width:48px;height:44px;border-radius:10px;cursor:pointer}
+.lang [aria-pressed=true]{background:var(--ink);color:#fff}
+.hero{padding:0 max(5vw,16px);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero p{font-size:19px;margin:20px 0 28px;max-width:32em}
+.hero svg{display:block;width:100%;max-height:580px;margin-bottom:-26px}
+.time{background:var(--ink);position:relative;padding:14px 0;overflow:hidden}
+.row{display:flex;gap:5px;margin:5px 0;width:112%}
+.row i{height:34px;border-radius:7px;flex:var(--w) 0 0;background:var(--c)}
+.row.s i{height:20px}
+.head{position:absolute;inset:0 0 0 auto;width:100%;animation:run 16s linear infinite;pointer-events:none}
+.head::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:#fff}
+.head::after{content:"";position:absolute;left:-8px;top:0;border:10px solid transparent;border-top:14px solid #fff}
+@keyframes run{from{transform:translateX(12%)}to{transform:translateX(96%)}}
+#courses{background:#fff}
+.note{font-size:15px;margin-top:12px;max-width:44em}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.card{border-radius:24px;overflow:hidden;display:flex;flex-direction:column;background:var(--b);color:var(--f)}
+.card svg{display:block;width:100%}
+.card div{padding:24px;display:flex;flex-direction:column;flex:1;gap:14px}
+.card ul{padding-left:20px;display:grid;gap:6px;margin-bottom:auto}
+.card b{font-size:20px;margin-top:8px}
+.card .btn{background:var(--k);color:var(--t)}.card .btn:hover{opacity:.88}
+#how{background:var(--sun)}
+ol{list-style:none;padding:0;margin-top:36px;display:grid;grid-template-columns:3fr 4fr 5fr;gap:6px}
+ol li{background:var(--ink);color:#fff;border-radius:14px;padding:24px}
+ol li:last-child{background:var(--blue)}
+ol h3{margin-bottom:10px}
+#buy .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+label{display:block;font-weight:700;margin:20px 0 6px}
+input,select{width:100%;height:52px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);font:16px Rubik,Arial,sans-serif;padding:0 14px}
+.chat{background:var(--blue);border-radius:28px;padding:28px}
+.chat p{background:#fff;border-radius:20px 20px 4px 20px;padding:18px 20px;margin-bottom:20px;font-size:18px;overflow-wrap:anywhere}
+.chat .btn{width:100%;background:var(--sun);color:var(--ink)}.chat .btn:hover{background:#fff}
+.chat small{display:block;color:#fff;font-size:14px;margin-top:14px}
+footer{background:var(--ink);color:#fff;padding:28px max(5vw,16px)}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+footer a{padding:8px 0}
+@media(max-width:860px){ol{grid-template-columns:minmax(0,1fr)}.hero .in>div{padding-bottom:32px}nav{display:none}.cards{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:2fr 3fr}.card svg{height:100%;object-fit:cover}}
+@media(max-width:620px){.hero .in,#buy .in,ol{grid-template-columns:minmax(0,1fr)}.card{display:flex}.hero{padding-top:14px}.hero .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.head{animation:none;transform:translateX(40%)}}
+</style></head><body>
+<header><div class="in"><a class="logo" href="#top" data-ru="Курсы по видео">Видео курстар</a>
+<nav><a href="#courses" data-ru="Курсы">Курстар</a><a href="#how" data-ru="Как записаться">Қалай жазыламын</a><a href="#buy" data-ru="Купить">Сатып алу</a></nav>
+<div class="lang"><button id="kk" aria-label="Қазақша">ҚАЗ</button><button id="ru" aria-label="Русский">РУС</button></div></div></header>
+<main id="top">
+<section class="hero"><div class="in"><div>
+<h1 data-ru="Научитесь снимать и монтировать видео">Видео түсіріп, монтаждауды үйреніңіз</h1>
+<p data-ru="Рилс на телефон, монтаж с помощью ИИ и длинные ролики для YouTube. Выберите курс и напишите мне в WhatsApp.">Телефонмен рилс түсіру, ЖИ көмегімен монтаж және YouTube-қа арналған ұзын видео. Курсты таңдап, WhatsApp-қа жазыңыз.</p>
+<a class="btn" href="#courses" data-ru="Выбрать курс">Курс таңдау</a></div>
+<svg viewBox="0 0 560 560" role="img" aria-label="Телефон">
+<defs><clipPath id="s"><rect x="152" y="52" width="256" height="540" rx="30"/></clipPath><linearGradient id="g" x2="0" y2="1"><stop stop-color="#4a63ff"/><stop offset="1" stop-color="#2336e0"/></linearGradient></defs>
+<circle cx="285" cy="300" r="258" fill="#ffdf3a"/><path d="M285 42a258 258 0 0 1 0 516 330 330 0 0 0 0-516" fill="#ffc91f"/>
+<g transform="rotate(5 280 300)">
+<rect x="154" y="48" width="290" height="580" rx="46" fill="#b83217"/>
+<rect x="136" y="36" width="288" height="580" rx="46" fill="#1d1022"/><path d="M139 90q0-51 46-51h190" fill="none" stroke="#6d5a75" stroke-width="3"/>
+<g clip-path="url(#s)"><rect x="152" y="52" width="256" height="540" fill="url(#g)"/>
+<circle cx="352" cy="150" r="66" fill="#6f84ff"/><circle cx="352" cy="150" r="42" fill="#fff3b0"/>
+<path d="M152 330h44V190h-44zM166 210h18v96h-18z" fill="#1a28ad"/>
+<path d="M128 600q0-162 106-178h88q106 16 106 178z" fill="#ff5533"/><path d="M322 422q106 16 106 178h-70q8-120-60-178z" fill="#d83c1c"/>
+<path d="M246 370h66v58q-33 34-66 0z" fill="#d98a62"/>
+<path d="M204 270q-10-104 76-106 88 2 76 110l-8 60H212z" fill="#1d1022"/>
+<path d="M218 274q0-66 62-66t62 66v44q0 74-62 76-62-2-62-76z" fill="#f4b088"/><path d="M342 274v44q0 74-62 76 34-30 34-90v-84q28 14 28 54" fill="#e2946b"/>
+<path d="M214 278q8-66 66-76 58 8 68 76-26-14-40-44-40 36-94 44" fill="#1d1022"/>
+<path d="M238 278q14-10 26 0M296 278q14-10 26 0" stroke="#1d1022" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="252" cy="297" r="7" fill="#1d1022"/><circle cx="309" cy="297" r="7" fill="#1d1022"/>
+<path d="M280 300q-10 24 4 26" stroke="#b96c47" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M254 344h54q-6 28-27 28t-27-28" fill="#7c1c22"/><path d="M258 344h46v9h-46z" fill="#fff"/>
+<rect x="270" y="446" width="22" height="42" rx="11" fill="#1d1022"/>
+</g>
+<rect x="246" y="66" width="68" height="20" rx="10" fill="#1d1022"/>
+<g transform="rotate(-5 280 456)"><rect x="96" y="424" width="368" height="72" rx="14" fill="#1d1022"/><rect x="90" y="416" width="368" height="72" rx="14" fill="#fff"/><text id="cap" x="274" y="466" text-anchor="middle" font-family="Rubik,Arial" font-weight="900" font-size="38" fill="#1d1022">түсіреміз</text></g>
+</g>
+<g transform="rotate(-12 86 190)"><rect x="34" y="142" width="104" height="104" rx="24" fill="#1d1022"/><rect x="28" y="134" width="104" height="104" rx="24" fill="#fff"/><path d="m64 160 42 26-42 26z" fill="#ff5533"/></g>
+<g transform="rotate(12 490 250)" fill="none" stroke-linecap="round"><path d="m454 206 58 78M512 206l-58 78" stroke="#1d1022" stroke-width="11"/><circle cx="446" cy="298" r="17" stroke="#2336e0" stroke-width="11"/><circle cx="520" cy="298" r="17" stroke="#2336e0" stroke-width="11"/></g>
+</svg></div></section>
+<div class="time" aria-hidden="true"><div class="row" id="r1"></div><div class="row" id="r2"></div><div class="row s" id="r3"></div><div class="head"></div></div>
+<section class="band" id="courses"><div class="in"><h2 data-ru="Три курса">Үш курс</h2>
+<p class="note" data-ru="Названия и программы пока для примера.">Курс атаулары мен бағдарламалары әзірге үлгі ретінде берілген.</p>
+<div class="cards" id="cards"></div></div></section>
+<section class="band" id="how"><div class="in"><h2 data-ru="Как записаться">Курсқа қалай жазыламын</h2><ol>
+<li><h3 data-ru="Выберите курс">Курсты таңдаңыз</h3><p data-ru="Не уверены, какой подходит, — спросите в чате.">Қайсысы керегін білмесеңіз, чатта сұраңыз.</p></li>
+<li><h3 data-ru="Напишите в WhatsApp">WhatsApp-қа жазыңыз</h3><p data-ru="Сообщение уже готово, останется нажать «Отправить».">Хабарлама дайын тұрады, тек «Жіберу» батырмасын басасыз.</p></li>
+<li><h3 data-ru="Оплатите и начинайте">Төлем жасап, оқуды бастаңыз</h3><p data-ru="Цену, способ оплаты и дату начала я напишу вам в чате.">Бағасын, төлем жолын және басталатын күнін чатта жазамын.</p></li></ol></div></section>
+<section class="band" id="buy"><div class="in"><div><h2 data-ru="Напишите мне">Маған жазыңыз</h2>
+<label for="name" data-ru="Ваше имя">Атыңыз</label><input id="name" autocomplete="given-name" maxlength="40">
+<label for="pick" data-ru="Курс">Курс</label><select id="pick"></select></div>
+<div class="chat"><p id="msg" aria-live="polite"></p><a class="btn" id="go" target="_blank" rel="noopener" data-ru="Открыть WhatsApp">WhatsApp-ты ашу</a><small id="nonum" data-ru="Номер ещё не добавлен: WhatsApp предложит выбрать контакт.">Нөмір әлі қосылмаған: WhatsApp контактіні таңдауды сұрайды.</small></div></div></section>
+</main>
+<footer><div class="in"><span data-ru="Курсы по видео">Видео курстар</span><a href="#top" data-ru="Наверх">Жоғарыға</a></div></footer>
+<script>{
+// ===== НАСТРОЙКИ: номер только цифрами (77001234567); price — цена, пусто = «цена в WhatsApp» =====
+const PHONE='';
+const courses=[
+ {price:'',b:'#ff5533',f:'#1d1022',k:'#1d1022',t:'#fff',
+  kk:['Телефонмен рилс түсіру',['Жарық пен кадрды дұрыс қою','Алғашқы үш секундқа мәтін жазу','Камера алдында еркін сөйлеу']],
+  ru:['Съёмка рилс на телефон',['Поставить свет и кадр','Написать текст для первых трёх секунд','Свободно говорить на камеру']],
+  art:'<rect width="400" height="220" fill="#ffdf3a"/><path d="M0 0h150L330 220H60z" fill="#fff3b0"/><path d="m200 132-52 88M200 132l52 88M200 132v88" stroke="#1d1022" stroke-width="10" stroke-linecap="round"/><rect x="112" y="38" width="176" height="96" rx="15" fill="#1d1022"/><rect x="122" y="48" width="156" height="76" rx="7" fill="#2336e0"/><circle cx="200" cy="78" r="17" fill="#f4b088"/><path d="M168 124q2-28 32-28t32 28" fill="#ff5533"/><circle cx="264" cy="60" r="6" fill="#ff5533"/>'},
+ {price:'',b:'#ffdf3a',f:'#1d1022',k:'#1d1022',t:'#fff',
+  kk:['ЖИ көмегімен видеомонтаж',['Артық үзілістерді қиып тастау','Субтитр мен анимация қосу','Музыка мен дыбысты келтіру']],
+  ru:['Монтаж видео с помощью ИИ',['Вырезать лишние паузы','Добавить субтитры и анимацию','Подобрать музыку и звук']],
+  art:'<rect width="400" height="220" fill="#2336e0"/><rect x="-10" y="40" width="190" height="56" rx="10" fill="#ff5533"/><rect x="222" y="40" width="190" height="56" rx="10" fill="#ff5533"/><rect x="-10" y="112" width="120" height="34" rx="8" fill="#fff"/><rect x="118" y="112" width="294" height="34" rx="8" fill="#8fa0ff"/><path d="M0 184h14l8-18 10 36 10-28 8 10h24l8-22 10 40 12-30 8 12h30l8-14 10 28 10-20 8 6h36l8-22 10 40 12-30 8 12h30l8-14 10 28 10-20 8 6h70" fill="none" stroke="#ffdf3a" stroke-width="5"/><path d="M201 14v192" stroke="#fff" stroke-width="5"/><path d="M186 6h30l-15 24z" fill="#fff"/>'},
+ {price:'',b:'#2336e0',f:'#fff',k:'#ffdf3a',t:'#1d1022',
+  kk:['YouTube-қа арналған ұзын видео',['Сценарийдің құрылымын құру','Көрерменді соңына дейін ұстау','Мұқаба мен атау жасау']],
+  ru:['Длинные видео для YouTube',['Выстроить структуру сценария','Удержать зрителя до конца','Сделать обложку и название']],
+  art:'<rect width="400" height="220" fill="#ff5533"/><rect x="66" y="34" width="280" height="162" rx="16" fill="#b83217"/><rect x="56" y="24" width="280" height="162" rx="16" fill="#fff"/><path d="M56 40q0-16 16-16h248q16 0 16 16v104H56z" fill="#ffdf3a"/><path d="M56 144 130 72l56 52 38-34 112 54z" fill="#2336e0"/><circle cx="284" cy="60" r="18" fill="#fff"/><circle cx="196" cy="88" r="36" fill="#1d1022"/><path d="m185 68 32 20-32 20z" fill="#fff"/><path d="M74 164h244" stroke="#d9d2dc" stroke-width="8" stroke-linecap="round"/><path d="M74 164h130" stroke="#ff5533" stroke-width="8" stroke-linecap="round"/><circle cx="204" cy="164" r="10" fill="#ff5533"/>'}];
+const $=i=>document.getElementById(i),texts=[...document.querySelectorAll('[data-ru]')];
+texts.forEach(e=>e.dataset.kk=e.textContent);
+const st={lang:'kk',name:'',c:0};
+try{if(localStorage.lang==='ru')st.lang='ru'}catch{}
+const T={kk:{price:'Бағасы WhatsApp-та',buy:'Сатып алу',m:(n,c)=>`Сәлеметсіз бе!${n?` Менің атым ${n}.`:''} «${c}» курсына жазылғым келеді. Бағасы қандай?`,caps:['түсіреміз','қиямыз','жариялаймыз']},
+ ru:{price:'Цена в WhatsApp',buy:'Купить',m:(n,c)=>`Здравствуйте!${n?` Меня зовут ${n}.`:''} Хочу записаться на курс «${c}». Сколько он стоит?`,caps:['снимаем','монтируем','публикуем']}};
+const wa=m=>`https://wa.me/${PHONE}?text=${encodeURIComponent(m)}`;
+const msg=()=>{const m=T[st.lang].m(st.name.trim(),courses[st.c][st.lang][0]);$('msg').textContent=m;$('go').href=wa(m)};
+let ci=0;const cap=()=>$('cap').textContent=T[st.lang].caps[ci%3];
+const draw=()=>{const l=st.lang,t=T[l];document.documentElement.lang=l;
+ texts.forEach(e=>e.textContent=e.dataset[l]);
+ ['kk','ru'].forEach(i=>$(i).setAttribute('aria-pressed',i===l));
+ $('cards').innerHTML=courses.map(c=>`<article class="card" style="--b:${c.b};--f:${c.f};--k:${c.k};--t:${c.t}"><svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">${c.art}</svg><div><h3>${c[l][0]}</h3><ul>${c[l][1].map(x=>`<li>${x}</li>`).join('')}</ul><b>${c.price||t.price}</b><a class="btn" target="_blank" rel="noopener" href="${wa(t.m('',c[l][0]))}">${t.buy}</a></div></article>`).join('');
+ $('pick').innerHTML=courses.map((c,i)=>`<option value="${i}">${c[l][0]}</option>`).join('');$('pick').value=st.c;
+ $('name').value=st.name;cap();msg()};
+const save=()=>window.claude?.hot?.snapshot?.(()=>st);
+['kk','ru'].forEach(i=>$(i).onclick=()=>{st.lang=i;try{localStorage.lang=i}catch{}draw();save()});
+$('name').oninput=e=>{st.name=e.target.value;msg();save()};
+$('pick').onchange=e=>{st.c=+e.target.value;msg();save()};
+$('nonum').hidden=!!PHONE;
+const cl=(id,a)=>$(id).innerHTML=a.map(([w,c])=>`<i style="--w:${w};--c:${c}"></i>`).join('');
+cl('r1',[[3,'#ffdf3a'],[2,'#ffdf3a'],[5,'#fff'],[2,'#ffdf3a'],[4,'#ffdf3a'],[3,'#fff']]);
+cl('r2',[[5,'#ff5533'],[3,'#ff5533'],[4,'#ff8a6f'],[6,'#ff5533'],[2,'#ff8a6f']]);
+cl('r3',[[9,'#4a63ff'],[4,'#8fa0ff'],[8,'#4a63ff']]);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{ci++;cap()},1800);
+const start=d=>{Object.assign(st,d||{});draw()};
+draw();window.claude?.hot?.ready?.(start);
+}</script></body></html>
